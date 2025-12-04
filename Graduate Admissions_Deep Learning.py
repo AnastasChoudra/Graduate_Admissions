@@ -80,7 +80,7 @@ rand_search = RandomizedSearchCV(
     n_iter=12,
     cv=3,
     scoring='neg_mean_absolute_error',
-    n_jobs=1,
+    n_jobs=-1,
     random_state=42
 )
 
